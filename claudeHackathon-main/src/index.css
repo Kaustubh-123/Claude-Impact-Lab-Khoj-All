@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --user-primary: #1D9E75;
+  --admin-primary: #0C447C;
+  --missing-bg: #FCEBEB;
+  --missing-text: #A32D2D;
+  --match-bg: #FAEEDA;
+  --match-text: #854F0B;
+  --reunited-bg: #EAF3DE;
+  --reunited-text: #3B6D11;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #f5f5f5;
+}
+
+#root {
+  min-height: 100vh;
+}

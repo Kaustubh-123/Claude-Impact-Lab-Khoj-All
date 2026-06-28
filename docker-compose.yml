@@ -1,0 +1,38 @@
+version: "3.9"
+
+# Kumbh Mela 2027 — Team 21 unified stack
+# Run: docker compose up --build
+# Or native: see each service's README
+
+services:
+
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  kho-ya-paya:
+    build: ./kho-ya-paya
+    ports:
+      - "7860:7860"
+    environment:
+      # Internal docker DNS name so bridge.py can reach the backend
+      - BACKEND_URL=http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy

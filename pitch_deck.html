@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>KHOJ - Kumbh Mela 2027</title>
+
+    <!-- Reveal.js core -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+    
+    <!-- Modern Dark Theme -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/blood.min.css" id="theme">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Custom KHOJ Styles to match the UI */
+        .reveal .slides section {
+            text-align: left;
+        }
+        .reveal h1, .reveal h2, .reveal h3 {
+            text-transform: none;
+            font-family: 'Inter', system-ui, sans-serif;
+            font-weight: 800;
+        }
+        .reveal h1 {
+            font-size: 4em;
+            background: -webkit-linear-gradient(#fff, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .khoj-red { color: #dc2626 !important; }
+        .khoj-blue { color: #2563eb !important; }
+        .khoj-purple { color: #9333ea !important; }
+        
+        .feature-box {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .icon-large {
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+        ul.styled-list li {
+            margin-bottom: 15px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Slide 1: Title -->
+            <section style="text-align: center;">
+                <i class="fa-solid fa-magnifying-glass khoj-red" style="font-size: 3em; margin-bottom: 20px;"></i>
+                <h1>KHOJ</h1>
+                <h3 style="color: #cbd5e1; font-weight: 400;">Privacy-Safe AI Triage Network</h3>
+                <p style="color: #94a3b8; margin-top: 40px; font-size: 0.8em;">Kumbh Mela 2027 • Team 21 • Claude Impact Lab</p>
+            </section>
+
+            <!-- Slide 2: The Problem -->
+            <section>
+                <h2><span class="khoj-red">The</span> Challenge</h2>
+                <p style="color: #94a3b8;">When a loved one goes missing in a crowd of tens of millions, every second matters. But current methods fail:</p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-top: 40px;">
+                    <div class="feature-box" style="text-align: center;">
+                        <i class="fa-solid fa-users icon-large khoj-blue"></i>
+                        <h4>The Scale</h4>
+                        <p style="font-size: 0.6em; color: #cbd5e1;">Traditional search methods are useless in mega-crowds.</p>
+                    </div>
+                    <div class="feature-box" style="text-align: center;">
+                        <i class="fa-solid fa-walkie-talkie icon-large khoj-red"></i>
+                        <h4>The Bottleneck</h4>
+                        <p style="font-size: 0.6em; color: #cbd5e1;">Police control rooms get overwhelmed by vague descriptions.</p>
+                    </div>
+                    <div class="feature-box" style="text-align: center;">
+                        <i class="fa-solid fa-user-shield icon-large khoj-purple"></i>
+                        <h4>The Privacy Constraint</h4>
+                        <p style="font-size: 0.6em; color: #cbd5e1;">Constant biometric facial recognition is an ethical nightmare.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 3: The Solution -->
+            <section>
+                <h2>The <span class="khoj-blue">KHOJ</span> Solution</h2>
+                <div class="feature-box">
+                    <ul class="styled-list">
+                        <li><i class="fa-solid fa-network-wired khoj-blue"></i> <strong>Distributed Terminal Network:</strong> Physical kiosks placed at all major ghats and chokepoints.</li>
+                        <li><i class="fa-solid fa-eye-slash khoj-purple"></i> <strong>Privacy-Safe Scanning:</strong> We don't save faces. The AI extracts clothing & color metadata vectors locally on the device.</li>
+                        <li><i class="fa-solid fa-bolt khoj-red"></i> <strong>Instant Triage:</strong> A 1-click "I am Lost" button captures metadata and alerts the exact nearest police units.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Slide 4: Real Dataset Integration -->
+            <section>
+                <h2><span class="khoj-purple">Geospatial</span> Intelligence</h2>
+                <p style="color: #94a3b8; font-size: 0.8em;">We architected our system directly around the provided KML datasets.</p>
+                
+                <div class="feature-box">
+                    <p style="font-size: 0.7em; margin-bottom: 10px;"><strong>Data Pipeline:</strong></p>
+                    <p style="font-size: 0.6em; color: #cbd5e1;"><i class="fa-solid fa-code"></i> Parsed raw `.kml` (CCTV, Police, Chokepoints) into live GeoJSON.</p>
+                    <p style="font-size: 0.6em; color: #cbd5e1;"><i class="fa-solid fa-calculator"></i> Haversine distance formulas calculate dynamic search radiuses.</p>
+                    <p style="font-size: 0.6em; color: #cbd5e1;"><i class="fa-solid fa-map-location-dot"></i> Plotted live on the Admin Dashboard for visual command & control.</p>
+                </div>
+            </section>
+
+            <!-- Slide 5: Live Demo Transition -->
+            <section style="text-align: center;" data-background-color="#0f172a">
+                <i class="fa-solid fa-laptop-code" style="font-size: 4em; color: #38bdf8; margin-bottom: 20px;"></i>
+                <h1>Live Demo</h1>
+                <p style="color: #94a3b8;">Reunifying a family across the Nashik network.</p>
+                <br>
+                <div style="font-size: 0.6em; color: #64748b; border-top: 1px solid #334155; padding-top: 20px; text-align: left; max-width: 600px; margin: 0 auto;">
+                    <strong>Demo Steps:</strong><br>
+                    1. (Act I) The Lost Child at Ramkund Terminal.<br>
+                    2. (Act II) The Parents searching at Tapovan Terminal.<br>
+                    3. The Command Center Global Map.
+                </div>
+            </section>
+
+            <!-- Slide 6: Future Scope -->
+            <section>
+                <h2>Beyond <span class="khoj-red">2027</span></h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px;">
+                    <div class="feature-box">
+                        <i class="fa-solid fa-microphone khoj-blue"></i>
+                        <h4 style="margin-top:10px;">Vernacular Voice AI</h4>
+                        <p style="font-size: 0.6em; color: #cbd5e1;">Voice-to-text in local dialects for illiterate or panicked pilgrims.</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fa-solid fa-plane-up khoj-purple"></i>
+                        <h4 style="margin-top:10px;">Drone Dispatch</h4>
+                        <p style="font-size: 0.6em; color: #cbd5e1;">Pinging Kiosk coordinates directly to automated aerial units.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 7: End -->
+            <section style="text-align: center;">
+                <h1 style="font-size: 5em;">Thank You</h1>
+                <p style="color: #94a3b8;">Questions?</p>
+                <p style="margin-top: 50px; font-size: 0.5em; color: #64748b;">Team 21 - Claude Impact Lab</p>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Reveal.js scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            transition: 'slide',
+            controls: true,
+            progress: true,
+            center: true,
+            // Styling overrides
+            backgroundTransition: 'fade'
+        });
+    </script>
+</body>
+</html>

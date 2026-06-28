@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+runtime/
+.streamlit/
+*.log
+models/
+.claude/settings.local.json
+
+# SQLite demo DB (regenerate with: python seed.py)
+kho.db
+kho.db-wal
+kho.db-shm
